@@ -1,0 +1,17 @@
+{
+  "_id": "68ff3eaa24a9b5e1",
+  "name": "Idrima's Protection",
+  "type": "ability",
+  "system": {
+    "rating": 0,
+    "abilityType": "breakout",
+    "keywordId": "",
+    "breakoutBonus": 5,
+    "isAugmenting": false,
+    "description": "<p>Breakout under primary Earth or Fertility Rune. Usable when protecting cattle, herds, or grazing communities. Small but will grow with play.</p>"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "folder": "33f64ffbc2890013",
+  "flags": {}
+}

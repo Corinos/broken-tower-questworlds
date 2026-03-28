@@ -1,0 +1,22 @@
+{
+  "_id": "a6745f0eb2fadfb3",
+  "name": "Scene 4: The Rock Lizards",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "844b132f78031dd6",
+      "name": "Scene 4",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p><strong>Location:</strong> A rocky plateau. One cow separated from the herd, pursued by seven rock lizards.</p>\n<p>Mook group (Predator Pack 17) \u2014 single contest. They disengage if the cow is made inaccessible.</p>\n<p>Yanioth's earth elemental is the obvious solution and works perfectly here \u2014 no sacred ground complications yet. Let her have this moment cleanly.</p>\n<p>Vishi can communicate with the rescued cow. It knows where the others are and is extremely upset about the large stone woman.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

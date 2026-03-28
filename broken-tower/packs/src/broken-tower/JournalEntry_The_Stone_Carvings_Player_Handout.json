@@ -1,0 +1,22 @@
+{
+  "_id": "027336efa0f88c50",
+  "name": "The Stone Carvings (Player Handout)",
+  "folder": "67800c62a82dedc4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "915bedfb372cce67",
+      "name": "What the Carvings Show",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>The carvings inside the tower entrance are ancient \u2014 older than anything you learned in your initiation. The style is pre-Heortling, the symbols worn smooth by centuries of wind.</p>\n<p>You can make out: the Earth Rune, repeated in a border around the doorway. Cattle \u2014 many of them, rendered with unusual care, each one distinct. And at the center of the largest panel, a tall woman with her hands open, palms upward. She stands on ground from which roots and grain grow. Around her feet, wolves turn away.</p>\n<p>This was someone's temple once. Someone who protected herds.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

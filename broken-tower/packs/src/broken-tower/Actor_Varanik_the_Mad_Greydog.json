@@ -1,0 +1,16 @@
+{
+  "_id": "4e022825eea737a5",
+  "name": "Varanik, the Mad Greydog",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [],
+  "effects": [],
+  "folder": "37ffa656767042b3",
+  "flags": {},
+  "system": {
+    "resistanceRating": 22,
+    "resistanceLabel": "Hard (22) \u2014 sword",
+    "npcType": "independent",
+    "notes": "<h3>Abilities</h3><ul><li>Heortling Warrior: 17</li><li>Sword: 22 (+5)</li><li>Air Rune: 13</li><li>Berserk Ferocity: 17 (augments attacks)</li><li>Broken Mind (permanent, degree 4): removes social/reasoning/magical capacity</li></ul><p><strong>Resolve Points:</strong> 3. Attacks immediately, no tactics, cannot flee or be negotiated with. +3 from surprise on first exchange.</p><p>After combat \u2014 Vishi Spirit Rune vs. Challenging (15): fragments. 2\u00b0 victory: image of stone carvings.</p>"
+  }
+}

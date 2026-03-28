@@ -1,0 +1,22 @@
+{
+  "_id": "9f6c49c004fd5e7d",
+  "name": "Scene 8: Aftermath and the Question of Danakos",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "36de065a8c981aaa",
+      "name": "Scene 8",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>Danakos remembers everything. The farmers. Lannike. His companions. All of it. He does not reach for excuses because there are none he would accept from himself.</p>\n<p>Under Heortling law: deliberate killing of non-combatants, murder of a kinswoman, murder of companions who trusted him. Each carries weight with the gods individually. Together they represent a cascade of violations with genuine theological consequences.</p>\n<h3>What To Do With Him</h3>\n<p>Bringing him back alive for proper judgment is not a formality \u2014 it is part of putting something right that he broke at a fundamental level. Killing him now, outside of proper process, would add one more layer of wrong to a story that already has too many.</p>\n<p>Vasana's Honor 5M is the mechanical anchor for this tension.</p>\n<p>The surviving Greydog is willing to return with the party and testify \u2014 not to minimize Danakos's crimes, but because the full truth, including Idrima's involvement, belongs in front of the people making the judgment.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

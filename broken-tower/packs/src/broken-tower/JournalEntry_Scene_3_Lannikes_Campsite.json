@@ -1,0 +1,22 @@
+{
+  "_id": "67f05ac8b31e1f2b",
+  "name": "Scene 3: Lannike's Campsite",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "4b252981cbf00e31",
+      "name": "Scene 3",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p><strong>Location:</strong> A rocky gully. Lannike's body lies face-down, throat cut. Signs of a larger camp.</p>\n<p>The old hermit <strong>Carthalo</strong> (broken shaman, Spirit Rune 13) insists on a proper burial. His insistence is absolute and correct. The dead must be tended.</p>\n<h3>Sorala's Reconstruction</h3>\n<p>vs. <strong>Base (10)</strong>. Any success: the camp, the argument, Danakos's face \u2014 wrong, flat, certain. 2+ degree victory: the night before \u2014 Danakos waking from sleep sweating, staring northwest, beginning to give orders in a low voice. The dream.</p>\n<h3>The Burial and Raising Lannike's Ghost</h3>\n<p>Group contest, each PC contributing a relevant ability, vs. <strong>Base (10)</strong>. Any victory: Lannike's spirit appears. 0-degree victory: Vishi must separately calm her (Base 10, Spirit Rune) before she can speak coherently.</p>\n<p><strong>What Lannike tells them:</strong> Danakos woke changed. She tried to stop him and he killed her. She wants someone to tell her family what happened. She asks them to make sure the truth is known so it can be properly accounted for. She does not ask for revenge. She wants things to be made right.</p>\n<p>After she speaks, let her go. She has said what she needed to say and she deserves rest.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

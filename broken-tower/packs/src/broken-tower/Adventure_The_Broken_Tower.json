@@ -1,0 +1,1914 @@
+{
+  "_id": "d554d00d022d4b7f",
+  "name": "The Broken Tower",
+  "img": "",
+  "caption": "A QuestWorlds conversion of the RuneQuest Quickstart scenario",
+  "description": "<p>A conversion of <em>The Broken Tower</em> from RuneQuest: Roleplaying in Glorantha for use with the QuestWorlds Core Rulebook (v1.1). Includes five pregenerated heroes, all NPCs, GM reference journals for all nine scenes, player handouts, and quick-reference tables.</p><p><strong>Contents:</strong> 5 player characters, 4 NPCs, 4 reward items, 16 journal entries, 2 roll tables.</p>",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "actors": [
+    {
+      "_id": "d50ebdf8ddb2e592",
+      "name": "Danakos, Son of Egrost",
+      "type": "npc",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [],
+      "effects": [],
+      "folder": "37ffa656767042b3",
+      "flags": {},
+      "system": {
+        "resistanceRating": 22,
+        "resistanceLabel": "Hard (22) \u2014 sword",
+        "npcType": "master",
+        "notes": "<h3>Abilities</h3><ul><li>Air Rune (Orlanth Adventurous): 17</li><li>Sword: 22 (+5 breakout)</li><li>Tactics: 20 (+3 breakout)</li><li>Death Rune: 17</li><li>Heortling Warrior: 17</li><li>Hate (Colymar / Ernaldori): 25 (5M)</li></ul><h3>Spirit Magic</h3><ul><li>Fanaticism: +5 to one combat roll/scene</li><li>Bladesharp: +3 to sword (effective 25)</li><li>Demoralize: vs. target's best Rune</li></ul><p><strong>Resolve Points:</strong> 3 (+1 from Idrima = 4 effective while on sacred ground). Idrima's extra resolve cannot be removed by combat \u2014 only by her withdrawing or Spirit Rune vs. Punishing (5M = 25).</p><p>Fights without self-preservation. Not the villain \u2014 the second victim. Remembers everything when Idrima withdraws.</p>"
+      }
+    },
+    {
+      "_id": "127bcc7d2e40813a",
+      "name": "Harmast, Son of Baranthos",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [
+        {
+          "_id": "bfc754fc21a3af4a",
+          "name": "Air Rune (Orlanth Rex)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "f9f7ca1f3a7311bb",
+          "name": "Voice of Command",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "bfc754fc21a3af4a",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "8ed8aa5f734b13f0",
+          "name": "Inspire Followers",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "bfc754fc21a3af4a",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "daa8962ae1ca4781",
+          "name": "Man Rune",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "d9e6e89ec39ce857",
+          "name": "Movement Rune",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "3370fcc663b4d2aa",
+          "name": "Heortling Warrior",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "c7d545467654c7f2",
+          "name": "Spear & Shield",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "3370fcc663b4d2aa",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "3950791027343132",
+          "name": "Farmer / Clan Leader",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "9077b0b31f867400",
+          "name": "Negotiate",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "3950791027343132",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "e3b5332bd17c44eb",
+          "name": "Clan Lore",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "3950791027343132",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "b79269a52fedb1b8",
+          "name": "Honor",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "9dc864aaab8ec436",
+          "name": "Devotion (Orlanth)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "cd9e2ecb437345b9",
+          "name": "Loyalty (Ernaldori Clan)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        }
+      ],
+      "effects": [],
+      "folder": "1fdada47a75824fe",
+      "flags": {},
+      "system": {
+        "occupation": "Noble Farmer / Clan Leader",
+        "community": "Ernaldori",
+        "homeland": "Sartar",
+        "storyPoints": {
+          "value": 3,
+          "max": 3
+        },
+        "experience": {
+          "value": 0,
+          "advances": 0
+        },
+        "resolutionPoints": {
+          "value": 0,
+          "max": 5
+        },
+        "penaltyTotal": 0,
+        "bonusTotal": 0,
+        "notes": "<p>Social anchor. Clan Lore (TN 20) recognizes Danakos broke deep taboos. Negotiate (TN 22) is the best tool for the surviving Greydog. Most likely to be suspicious of any deal with Idrima.</p>"
+      }
+    },
+    {
+      "_id": "55184d8f6357b570",
+      "name": "Vasana, Daughter of Farnan",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [
+        {
+          "_id": "6da9d7589f1e30f3",
+          "name": "Air Rune (Orlanth Adventurous)",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "1db65aee2be790ce",
+          "name": "Summon/Command Air Elemental",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "6da9d7589f1e30f3",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "af228428ebd6eeb2",
+          "name": "Lightning",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "6da9d7589f1e30f3",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "ba34a4e7f23ed626",
+          "name": "Death Rune",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "4ec90dd6e2a6bc77",
+          "name": "Truth Rune",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "9e372a3721a2f805",
+          "name": "Movement Rune",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "cd358bccf0585482",
+          "name": "Heortling Warrior",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "44bcc480292fd846",
+          "name": "Broadsword",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "cd358bccf0585482",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "f122c9d87417b8b1",
+          "name": "Bison Rider",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "cd358bccf0585482",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "226221dc3d48fc85",
+          "name": "Shield & Spear",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "cd358bccf0585482",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "53edc9eb816511ae",
+          "name": "Honor",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "8868991993a87656",
+          "name": "Hate (Lunar Empire)",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "acbde8142e65fa95",
+          "name": "Devotion (Orlanth)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "3008d0418c5411b7",
+          "name": "Loyalty (Sartar / Argrath)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "623ed94803920779",
+          "name": "Grief (Father devoured by the Crimson Bat)",
+          "type": "flaw",
+          "system": {
+            "rating": 13,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        }
+      ],
+      "effects": [],
+      "folder": "1fdada47a75824fe",
+      "flags": {},
+      "system": {
+        "occupation": "Veteran Heavy Cavalry",
+        "community": "Ernaldori",
+        "homeland": "Sartar",
+        "storyPoints": {
+          "value": 3,
+          "max": 3
+        },
+        "experience": {
+          "value": 0,
+          "advances": 0
+        },
+        "resolutionPoints": {
+          "value": 0,
+          "max": 5
+        },
+        "penaltyTotal": 0,
+        "bonusTotal": 0,
+        "notes": "<p>Most powerful combatant. Honor 5M may trigger mandatory rolls if asked to act dishonorably. Air Rune breakouts less useful against Idrima.</p><p><strong>Mount:</strong> Riding Bison \u2014 Bison Charge 17; absorbs 1 resolve point before bolting.</p>"
+      }
+    },
+    {
+      "_id": "e0cc9ddf104a30b7",
+      "name": "Vishi Dunn",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [
+        {
+          "_id": "943fd456ed050155",
+          "name": "Spirit Rune (Daka Fal)",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "bb89a75e35d0eb37",
+          "name": "Spirit Combat",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "943fd456ed050155",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "96ab318c9796f99e",
+          "name": "Summon Ancestor Spirit",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "943fd456ed050155",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "a4c3df0b6788f2c7",
+          "name": "Speak with Dead",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "943fd456ed050155",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "20121d879d8f72c4",
+          "name": "Illusion Rune",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "5bf698b832d0d815",
+          "name": "Water Rune",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "30d2d01e49a37c29",
+          "name": "Praxian Shaman",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "63656c56176bc849",
+          "name": "Fetch (spirit companion)",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "30d2d01e49a37c29",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "764ba66fd9c77bb1",
+          "name": "Sensing Hidden Spirits",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "30d2d01e49a37c29",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "76f50e76a6175a67",
+          "name": "Devotion (Daka Fal)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "d430db8c5366484d",
+          "name": "Cousin Monkey (Tracking +5)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "a4a711894aad1d74",
+          "name": "Outsider (Praxian among Heortlings)",
+          "type": "flaw",
+          "system": {
+            "rating": 13,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        }
+      ],
+      "effects": [],
+      "folder": "1fdada47a75824fe",
+      "flags": {},
+      "system": {
+        "occupation": "Praxian Shaman (Assistant)",
+        "community": "Bison Tribe",
+        "homeland": "Prax",
+        "storyPoints": {
+          "value": 3,
+          "max": 3
+        },
+        "experience": {
+          "value": 0,
+          "advances": 0
+        },
+        "resolutionPoints": {
+          "value": 0,
+          "max": 5
+        },
+        "penaltyTotal": 0,
+        "bonusTotal": 0,
+        "notes": "<p>Essential at Lannike's campsite. Fetch perceives Idrima's influence \u2014 subdued earth-spirits, silence where animal spirits should be.</p><p>Speak with Dead vs. Base (10) raises Lannike. Spirit Rune vs. Challenging (15) reaches Varanik's mind. Spirit Rune vs. Punishing (25 = 5M) severs Idrima's thread in Danakos.</p><p><strong>Mount:</strong> Llama.</p>"
+      }
+    },
+    {
+      "_id": "4e022825eea737a5",
+      "name": "Varanik, the Mad Greydog",
+      "type": "npc",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [],
+      "effects": [],
+      "folder": "37ffa656767042b3",
+      "flags": {},
+      "system": {
+        "resistanceRating": 22,
+        "resistanceLabel": "Hard (22) \u2014 sword",
+        "npcType": "independent",
+        "notes": "<h3>Abilities</h3><ul><li>Heortling Warrior: 17</li><li>Sword: 22 (+5)</li><li>Air Rune: 13</li><li>Berserk Ferocity: 17 (augments attacks)</li><li>Broken Mind (permanent, degree 4): removes social/reasoning/magical capacity</li></ul><p><strong>Resolve Points:</strong> 3. Attacks immediately, no tactics, cannot flee or be negotiated with. +3 from surprise on first exchange.</p><p>After combat \u2014 Vishi Spirit Rune vs. Challenging (15): fragments. 2\u00b0 victory: image of stone carvings.</p>"
+      }
+    },
+    {
+      "_id": "0654ebed9b0a9b01",
+      "name": "Rock Lizard Pack",
+      "type": "npc",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [],
+      "effects": [],
+      "folder": "37ffa656767042b3",
+      "flags": {},
+      "system": {
+        "resistanceRating": 17,
+        "resistanceLabel": "Base (17, mook group)",
+        "npcType": "minion",
+        "notes": "<p>Mook group \u2014 single contest TN 17. Disengages if cow is made inaccessible. Scene 4 only. Yanioth's earth elemental handles this cleanly. Vishi can communicate with the rescued cow \u2014 it knows where the others are and is extremely upset about the large stone woman.</p>"
+      }
+    },
+    {
+      "_id": "15d1c5a0b8aaf9e0",
+      "name": "Yanioth, Vareena's Daughter",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [
+        {
+          "_id": "188ad02f7d40a6ac",
+          "name": "Earth Rune (Ernalda)",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "28c81803b252798d",
+          "name": "Summon/Command Earth Elemental",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "188ad02f7d40a6ac",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "4e6d8eea63a9a497",
+          "name": "Heal",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "188ad02f7d40a6ac",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "3fbe4fb95b66a719",
+          "name": "Speak to Earth Spirits",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "188ad02f7d40a6ac",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "9d481e13709e0a46",
+          "name": "Fertility Rune",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "294417afe3e47194",
+          "name": "Harmony Rune",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "ae405af5bd2c5696",
+          "name": "Heortling Warrior",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "0429a7c2f5463f25",
+          "name": "Battle Axe",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "ae405af5bd2c5696",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "2db8bd49fe3f2991",
+          "name": "Shield",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "ae405af5bd2c5696",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "d4ee4eb5a96a69aa",
+          "name": "Devotion (Ernalda)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "29491d7b6f91754c",
+          "name": "Loyalty (Vasana / family)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        }
+      ],
+      "effects": [],
+      "folder": "1fdada47a75824fe",
+      "flags": {},
+      "system": {
+        "occupation": "Earth Priestess / Warrior",
+        "community": "Ernaldori",
+        "homeland": "Sartar",
+        "storyPoints": {
+          "value": 3,
+          "max": 3
+        },
+        "experience": {
+          "value": 0,
+          "advances": 0
+        },
+        "resolutionPoints": {
+          "value": 0,
+          "max": 5
+        },
+        "penaltyTotal": 0,
+        "bonusTotal": 0,
+        "notes": "<p>Most naturally positioned to deal with Idrima. Earth Rune 5M speaks Idrima's language. Primary candidate for the devotion offer.</p><p><strong>Critical:</strong> If she summons her earth elemental near Idrima's sacred ground, Idrima may attempt to claim it: Yanioth Earth Rune (25) vs. Idrima (30). This is not hostility \u2014 it is simply what Idrima is.</p>"
+      }
+    },
+    {
+      "_id": "934a3c42c94e7cee",
+      "name": "Surviving Greydog",
+      "type": "npc",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [],
+      "effects": [],
+      "folder": "37ffa656767042b3",
+      "flags": {},
+      "system": {
+        "resistanceRating": 13,
+        "resistanceLabel": "Straightforward (13)",
+        "npcType": "independent",
+        "notes": "<h3>Abilities</h3><ul><li>Heortling Warrior: 13</li><li>Honor: 13</li><li>Loyalty (Greydog Clan): 17</li><li>Shame (active consequence, degree 1 = \u201310): until reparations formally accepted</li></ul><p>Comes forward unprompted if party approaches without weapons drawn. Gives full account, offers reparations. Willing to return with party and testify at judgment.</p>"
+      }
+    },
+    {
+      "_id": "b4ce74bbb22c1325",
+      "name": "Sorala, Daughter of Toria",
+      "type": "character",
+      "img": "icons/svg/mystery-man.svg",
+      "items": [
+        {
+          "_id": "283d8330602197fd",
+          "name": "Truth Rune (Lhankor Mhy)",
+          "type": "ability",
+          "system": {
+            "rating": 25,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "c910c0322afce13e",
+          "name": "Reconstruction",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "283d8330602197fd",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "f447b41bb919a66e",
+          "name": "Spirit Sight",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "283d8330602197fd",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "83b14c24c6a7e9af",
+          "name": "Ancient Lore",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "283d8330602197fd",
+            "breakoutBonus": 3,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "1fd759c14aa9341e",
+          "name": "Earth Rune",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "ef35edc49bf14c6d",
+          "name": "Heortling",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "keyword",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "29bcee4b573580e8",
+          "name": "Fast Talk",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "ef35edc49bf14c6d",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "c69b8e55c205ab75",
+          "name": "First Aid",
+          "type": "ability",
+          "system": {
+            "rating": 0,
+            "abilityType": "breakout",
+            "keywordId": "ef35edc49bf14c6d",
+            "breakoutBonus": 5,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "b2cbf0511df457bc",
+          "name": "Curious",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "81ec3a1c1adf77b4",
+          "name": "Devotion (Lhankor Mhy)",
+          "type": "ability",
+          "system": {
+            "rating": 17,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        },
+        {
+          "_id": "f162482626f63637",
+          "name": "Loyalty (Ernaldori Clan)",
+          "type": "ability",
+          "system": {
+            "rating": 13,
+            "abilityType": "standalone",
+            "keywordId": "",
+            "breakoutBonus": 0,
+            "isAugmenting": false,
+            "description": ""
+          },
+          "img": "icons/svg/item-bag.svg",
+          "effects": [],
+          "folder": null,
+          "flags": {}
+        }
+      ],
+      "effects": [],
+      "folder": "1fdada47a75824fe",
+      "flags": {},
+      "system": {
+        "occupation": "Sage / Investigator",
+        "community": "Ernaldori",
+        "homeland": "Sartar",
+        "storyPoints": {
+          "value": 3,
+          "max": 3
+        },
+        "experience": {
+          "value": 0,
+          "advances": 0
+        },
+        "resolutionPoints": {
+          "value": 0,
+          "max": 5
+        },
+        "penaltyTotal": 0,
+        "bonusTotal": 0,
+        "notes": "<p>Reconstruction (TN 30 = 10M) reads past events at Lannike's campsite, tower, cattle carcasses. Ancient Lore (TN 28 = 8M): vs. Challenging (15) identifies Idrima; vs. Hard (20) reveals the proper rite.</p>"
+      }
+    }
+  ],
+  "items": [
+    {
+      "_id": "68ff3eaa24a9b5e1",
+      "name": "Idrima's Protection",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": "<p>Breakout under primary Earth or Fertility Rune. Usable when protecting cattle, herds, or grazing communities. Small but will grow with play.</p>"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": "33f64ffbc2890013",
+      "flags": {}
+    },
+    {
+      "_id": "97b624927981aa13",
+      "name": "Devotion (Idrima)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "<p>Secondary devotion to Idrima, an ancient earth goddess of herd protection. Functions as any Devotion passion. May support Earth or Fertility Rune abilities. Awarded to the PC who sincerely offered devotion at the tower.</p>"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": "33f64ffbc2890013",
+      "flags": {}
+    },
+    {
+      "_id": "46f8ec9f5b3babb9",
+      "name": "Idrima's Blessing",
+      "type": "benefit",
+      "system": {
+        "bonus": 0,
+        "benefitType": "other",
+        "expiresOn": "",
+        "description": "<p>Narrative benefit. The GM should occasionally manifest Idrima's favor tangibly: a herd that should have sickened doesn't, a predator that turns away, a dream that warns of danger to livestock or community.</p>"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": "33f64ffbc2890013",
+      "flags": {}
+    },
+    {
+      "_id": "e4bc897910379904",
+      "name": "Pre-Heortling Deity Lore",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": "<p>Breakout under Truth Rune. Awarded to Sorala if she identified Idrima through Ancient Lore. There are other forgotten gods out there.</p>"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": "33f64ffbc2890013",
+      "flags": {}
+    }
+  ],
+  "journal": [
+    {
+      "_id": "67f05ac8b31e1f2b",
+      "name": "Scene 3: Lannike's Campsite",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "4b252981cbf00e31",
+          "name": "Scene 3",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p><strong>Location:</strong> A rocky gully. Lannike's body lies face-down, throat cut. Signs of a larger camp.</p>\n<p>The old hermit <strong>Carthalo</strong> (broken shaman, Spirit Rune 13) insists on a proper burial. His insistence is absolute and correct. The dead must be tended.</p>\n<h3>Sorala's Reconstruction</h3>\n<p>vs. <strong>Base (10)</strong>. Any success: the camp, the argument, Danakos's face \u2014 wrong, flat, certain. 2+ degree victory: the night before \u2014 Danakos waking from sleep sweating, staring northwest, beginning to give orders in a low voice. The dream.</p>\n<h3>The Burial and Raising Lannike's Ghost</h3>\n<p>Group contest, each PC contributing a relevant ability, vs. <strong>Base (10)</strong>. Any victory: Lannike's spirit appears. 0-degree victory: Vishi must separately calm her (Base 10, Spirit Rune) before she can speak coherently.</p>\n<p><strong>What Lannike tells them:</strong> Danakos woke changed. She tried to stop him and he killed her. She wants someone to tell her family what happened. She asks them to make sure the truth is known so it can be properly accounted for. She does not ask for revenge. She wants things to be made right.</p>\n<p>After she speaks, let her go. She has said what she needed to say and she deserves rest.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "dd3265ba30864556",
+      "name": "Adventure Overview & Threads",
+      "folder": "28cb026ed52a3f53",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "75513b6cdb1227ca",
+          "name": "The Three Threads",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<h2>Thread One \u2014 Danakos</h2>\n<p>A bitter Greydog warrior with a legitimate grudge against the Colymar. He raided their cattle \u2014 a recognized act of interclan rivalry. But during the raid he killed two farmers: non-combatants, innocent people. This was not a heat-of-the-moment error. To every Heortling it is a profound violation of Honor, of the gods' vision for how people must treat one another. His companions rode with him, and that shared guilt sits on them.</p>\n<h2>Thread Two \u2014 Idrima</h2>\n<p>An ancient earth goddess, old enough that most Heortlings have forgotten her name. She noticed Danakos passing through her territory and visited him in a dream. She did not deceive him. She offered power and glory if he would bring the cattle to her sacred ground. She simply did not explain the cost. She is not evil. She is old, hungry for worship after centuries of neglect, and no more bound by Heortling notions of fair dealing than the wind or the stone.</p>\n<h2>Thread Three \u2014 The Surviving Greydogs and Lannike</h2>\n<p>When Danakos changed direction after his dream, his companions knew something was wrong. Lannike confronted him, trying to turn the herd back. He killed her. To the remaining Greydogs this was the second profound violation: he murdered a kinswoman. They fell back to the tower and made a stand against him. He killed them too, and Idrima drank the blood as tribute.</p>\n<h2>The Escalation the GM Must Convey</h2>\n<p>The players should feel the weight of each transgression in order. First: farmers killed during a raid. Second: a kinswoman murdered to silence her conscience. Third: companions killed at the tower when they tried to stop him. Each layer is worse than the last. By the time the players reach the tower they should understand that whatever Danakos has become, he crossed lines that most Heortlings would die rather than cross.</p>\n<h2>The Resolution the Scenario Points Toward</h2>\n<p>Idrima does not need to be defeated. She needs to be <em>engaged with</em>. She has been without worshippers for so long that any sincere offer of devotion is genuinely meaningful to her. The interesting question is not \"how do we stop her\" but \"what does it mean to make a deal with something this old, and who among us is willing to?\"</p>\n<p>Danakos is a tragedy. He was not strong enough to handle what Idrima opened in him. He is dangerous, insane, and needs to be stopped \u2014 but the players should understand by the end that he was used. That does not erase what he did. It makes it worse.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "3bcd4ee04b4e4c3b",
+      "name": "Scene 5: The Cattle and the Surviving Greydog",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "6789a8b7d03cebbe",
+          "name": "Scene 5",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p><strong>Location:</strong> A hollow two kilometers from the tower. The bulk of the herd is here, restless and distressed. Three or four cattle are missing \u2014 taken to the tower.</p>\n<p>The Surviving Greydog is hiding in the rocks nearby. If the party approaches without weapons drawn, they come forward and give their full account unprompted, then offer reparations.</p>\n<h3>Harmast's Clan Lore</h3>\n<p>vs. <strong>Base (10)</strong>. Assesses the reparation offer. 2+ degree victory confirms: the surviving Greydog's forthcoming posture significantly changes the legal picture \u2014 this opens the path to weregild negotiation rather than blood feud.</p>\n<p>The bodies of the dead Greydogs are visible near the tower entrance. Sorala's Reconstruction shows Danakos killing them with the same flat, affectless certainty she saw at Lannike's campsite. The sprul-pa watched. He was praying while he did it.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "9f6c49c004fd5e7d",
+      "name": "Scene 8: Aftermath and the Question of Danakos",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "36de065a8c981aaa",
+          "name": "Scene 8",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>Danakos remembers everything. The farmers. Lannike. His companions. All of it. He does not reach for excuses because there are none he would accept from himself.</p>\n<p>Under Heortling law: deliberate killing of non-combatants, murder of a kinswoman, murder of companions who trusted him. Each carries weight with the gods individually. Together they represent a cascade of violations with genuine theological consequences.</p>\n<h3>What To Do With Him</h3>\n<p>Bringing him back alive for proper judgment is not a formality \u2014 it is part of putting something right that he broke at a fundamental level. Killing him now, outside of proper process, would add one more layer of wrong to a story that already has too many.</p>\n<p>Vasana's Honor 5M is the mechanical anchor for this tension.</p>\n<p>The surviving Greydog is willing to return with the party and testify \u2014 not to minimize Danakos's crimes, but because the full truth, including Idrima's involvement, belongs in front of the people making the judgment.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "42e188781ee8d32c",
+      "name": "Scene 2: The Road into the Badlands",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "27cf5b98cc4a128b",
+          "name": "Scene 2",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>Travel and atmosphere. Sixty cattle leave clear tracks \u2014 tracking is <strong>Routine (0)</strong> for anyone with a relevant ability.</p>\n<p>Vishi's Fetch, scouting in the spirit world, perceives something unusual: local earth-spirits are subdued and quiet, as though something much larger is present in the background. He cannot identify it yet. He knows it is old.</p>\n<p><strong>Optional weather complication:</strong> A late-season squall. Anyone not mounted contests their Warrior keyword against Straightforward (5) or takes \u20135 to their next physical action.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "b096704b0b335de5",
+      "name": "Rewards & Consequences",
+      "folder": "28cb026ed52a3f53",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "e20dc339ae520563",
+          "name": "Rewards",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<h2>Story Points</h2>\n<p>Refresh to 3 at the end of the session.</p>\n<h2>XP</h2>\n<p>1 per PC for each contest they lost during the session.</p>\n<h2>Idrima's Blessing (PC who made the devotion offer)</h2>\n<ul>\n<li>Add <strong>Devotion (Idrima)</strong> at 13 to the character sheet.</li>\n<li>Add breakout under primary Earth or Fertility Rune: <strong>Idrima's Protection (+5)</strong> \u2014 usable when protecting cattle, herds, or grazing communities.</li>\n<li>The GM should occasionally create situations where Idrima's favor manifests tangibly.</li>\n</ul>\n<h2>Harmast / Clan Benefits</h2>\n<ul>\n<li>If Danakos returned alive for proper judgment: +5 to Loyalty (Colymar) and a lasting positive relationship with Zarah's household.</li>\n<li>If reparations formally received and relayed: +3 to Negotiate breakout.</li>\n</ul>\n<h2>Sorala</h2>\n<ul>\n<li>If she identified Idrima through Ancient Lore: add <strong>Pre-Heortling Deity Lore (+3)</strong> as a breakout under Truth Rune.</li>\n</ul>\n<h2>The Reparations Thread (Future Play)</h2>\n<p>The surviving Greydog's offer of reparations, and the notification owed to the families of the dead Greydogs, are ongoing obligations. The GM should track these and bring them back into play.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "a6745f0eb2fadfb3",
+      "name": "Scene 4: The Rock Lizards",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "844b132f78031dd6",
+          "name": "Scene 4",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p><strong>Location:</strong> A rocky plateau. One cow separated from the herd, pursued by seven rock lizards.</p>\n<p>Mook group (Predator Pack 17) \u2014 single contest. They disengage if the cow is made inaccessible.</p>\n<p>Yanioth's earth elemental is the obvious solution and works perfectly here \u2014 no sacred ground complications yet. Let her have this moment cleanly.</p>\n<p>Vishi can communicate with the rescued cow. It knows where the others are and is extremely upset about the large stone woman.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "50d487c393d2d378",
+      "name": "Resistances Quick Reference",
+      "folder": "28cb026ed52a3f53",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "7e8e551e4bb8f00c",
+          "name": "Resistance Scale & Scene Resistances",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<h2>General Resistance Scale</h2>\n<table>\n<thead><tr><th>Name</th><th>TN</th></tr></thead>\n<tbody>\n<tr><td>Simple / Easy / Routine</td><td>0</td></tr>\n<tr><td>Straightforward</td><td>5</td></tr>\n<tr><td>Base</td><td>10</td></tr>\n<tr><td>Challenging</td><td>15</td></tr>\n<tr><td>Hard</td><td>20</td></tr>\n<tr><td>Punishing</td><td>25 (5M)</td></tr>\n<tr><td>Exceptional</td><td>30 (10M)</td></tr>\n</tbody>\n</table>\n<h2>Scene-Specific Resistances</h2>\n<table>\n<thead><tr><th>Challenge</th><th>TN</th></tr></thead>\n<tbody>\n<tr><td>Tracking the raiders</td><td>Routine (0)</td></tr>\n<tr><td>Initial questioning at Clearwine</td><td>Straightforward (5)</td></tr>\n<tr><td>Burial rite for Lannike</td><td>Base (10)</td></tr>\n<tr><td>Calming Lannike's ghost</td><td>Base (10)</td></tr>\n<tr><td>Sorala reading Lannike's campsite</td><td>Base (10)</td></tr>\n<tr><td>Sorala reading the tower approach</td><td>Base (10)</td></tr>\n<tr><td>Sorala identifying Idrima (basic)</td><td>Challenging (15)</td></tr>\n<tr><td>Sorala identifying proper rite</td><td>Hard (20)</td></tr>\n<tr><td>Rock lizard pack</td><td>Base (17 as mook group)</td></tr>\n<tr><td>Varanik (combat sequence)</td><td>Hard (22, his sword)</td></tr>\n<tr><td>Danakos (combat sequence)</td><td>Hard (22, his sword; +1 resolve from Idrima)</td></tr>\n<tr><td>Severing Idrima's thread in Danakos</td><td>Punishing (5M = 25)</td></tr>\n<tr><td>Idrima (devotion offer)</td><td>Base (10)</td></tr>\n<tr><td>Idrima (combat \u2014 strongly inadvisable)</td><td>Exceptional (10M = 30+)</td></tr>\n</tbody>\n</table>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "c1d7e67b4a55cb0e",
+      "name": "QuestWorlds Mechanics Cheat Sheet",
+      "folder": "28cb026ed52a3f53",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "eba508c69c9b78c8",
+          "name": "Mechanics Summary",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<h2>Core Resolution</h2>\n<p>Roll d20. Roll equal to or under your TN to succeed. Both hero and GM roll; compare results.</p>\n<h2>Contest Types</h2>\n<ul>\n<li><strong>Simple Contest:</strong> One roll each. Used for discrete challenges.</li>\n<li><strong>Sequence:</strong> Multiple exchanges tracking Resolve Points. Mooks yield after 1 RP lost; named NPCs start with 3.</li>\n</ul>\n<h2>Degrees of Victory/Defeat</h2>\n<table>\n<thead><tr><th>Degree</th><th>Meaning</th><th>Penalty</th></tr></thead>\n<tbody>\n<tr><td>0\u00b0</td><td>Victory at a price / defeat with a silver lining</td><td>\u20135</td></tr>\n<tr><td>1\u00b0</td><td>Clear outcome, lasting but manageable</td><td>\u201310</td></tr>\n<tr><td>2\u00b0</td><td>Significant, lasting days or weeks</td><td>\u201315</td></tr>\n<tr><td>3\u00b0</td><td>Major, story-changing</td><td>\u201320</td></tr>\n<tr><td>4\u00b0</td><td>Complete victory / total defeat</td><td>Removed from scene</td></tr>\n</tbody>\n</table>\n<h2>Augments</h2>\n<p>Roll augmenting ability vs. Base (10). Success = +3 to primary TN; roll \u2264 1/5 of TN = +6; failure = \u20133.</p>\n<h2>Mastery Notation</h2>\n<p>Ratings above 20 are written as XM. Raw storage: 5M = 25, 10M = 30, 8M = 28. The system displays these automatically.</p>\n<h2>Story Points</h2>\n<p>Spend to bump a roll result by one level. Refresh to 3 per session.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "e9c1739e5a9d006a",
+      "name": "Scene 6: Varanik",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "b7f7107400c795a0",
+          "name": "Scene 6",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>Varanik drops from the wall or charges from cover. Run as a quick sequence \u2014 two or three exchanges. Goal: stop him. Incapacitating without lethal force requires a specific prize, at +5 to the resistance.</p>\n<h3>After He Is Down</h3>\n<p>Vishi's Spirit Rune vs. <strong>Challenging (15)</strong>: fragments \u2014 <em>woman in the earth, cold hands, she took something, she's still hungry.</em> 2+ degree victory: a clear image of the stone carvings inside the tower entrance.</p>\n<h3>The Stone Carvings</h3>\n<p>Ancient Earth Rune motifs, cattle, a tall woman with her hands open.</p>\n<p>Sorala's Ancient Lore vs. <strong>Challenging (15)</strong>: a pre-Heortling herd goddess. vs. <strong>Hard (20)</strong>: the traditional offering \u2014 blood of a willing sacrifice, freely given, and a spoken promise of remembrance. The difference between what Danakos has been doing (slaughter, compulsion) and the proper rite (willing gift, sincere devotion) is significant. Idrima knows the difference.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "7c3b7b3a6feddd82",
+      "name": "Idrima \u2014 Full GM Notes",
+      "folder": "28cb026ed52a3f53",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "8e2c09ff6468852a",
+          "name": "Idrima, the Stone Woman",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<h2>Who She Is</h2>\n<p>Old enough that the tower was built in her honor before the Heortlings came to Dragon Pass. An earth goddess associated with the protection of herds and the fertility of grazing land. Every clan with cattle in this region once made small offerings to her, and she kept the wolves away, kept the grass green, kept the ewes fertile. Then the world changed, new cults rose, and people stopped remembering her name. She did not die. She went deep. She has been waiting.</p>\n<h2>Appearance</h2>\n<p>Taller than a human, made of layered stone and dark clay, her face smoothed by centuries into something almost featureless. She moves slowly and deliberately. She does not speak in words but in pressure, weight, and image.</p>\n<h2>What She Wants</h2>\n<p>Worship. Not conquest, not revenge. She wants to be remembered. She wants someone to speak her name and mean it.</p>\n<h2>She Is Not Evil</h2>\n<p>She fed on Varanik because she was hungry and he was there. She used Danakos because he was useful. She accepted blood as tribute because blood is tribute \u2014 it always has been, in the old ways. None of this violates her nature or her ethics. She simply does not share Heortling ethics, and never did.</p>\n<h2>Running Idrima</h2>\n<p>She is not aggressive unless the party actively tries to harm her or remove the cattle without acknowledgment. She watches. She waits to see what the party is. The ground shakes slightly when she moves. The sprul-pa orbit her like satellites. The air tastes of deep soil.</p>\n<p>If Yanioth approaches using her Earth Rune, Idrima turns to face her with complete attention. They speak the same language. Yanioth is a devotee of Ernalda, who is the Earth. Idrima is the Earth in this particular place. They are not the same, but they are kin.</p>\n<h2>Ratings</h2>\n<table>\n<thead><tr><th>Ability</th><th>TN</th></tr></thead>\n<tbody>\n<tr><td>Earth Rune (ancient goddess)</td><td>30 (10M)</td></tr>\n<tr><td>Earthquake Stomp (area, knocks prone)</td><td>35 (15M)</td></tr>\n<tr><td>Command Earth Elementals</td><td>35 (15M)</td></tr>\n<tr><td>Claim Earth Elemental (vs. summoner)</td><td>30 (10M)</td></tr>\n<tr><td>Enthrall (immobilizes, vs. Earth or Harmony Rune)</td><td>17</td></tr>\n<tr><td>Idrima's Dream (plant vision, out of combat only)</td><td>17</td></tr>\n<tr><td>Fertility Rune</td><td>17</td></tr>\n<tr><td>Stasis Rune</td><td>25 (5M)</td></tr>\n<tr><td>Sacred Ground modifier (on the hilltop)</td><td>+5 to all abilities</td></tr>\n</tbody>\n</table>\n<p><strong>Resolve Points (if combat is forced):</strong> 5 \u2014 she is a group-scale threat and is not intended to be defeated this way.</p>\n<h2>A Final Note</h2>\n<p>The temptation is to make the supernatural entity into a problem to be solved. Idrima is not a problem. She is a fact of the landscape, like a mountain or a river. The adventure ends well not when she is defeated but when she is <em>acknowledged</em>. That is a different kind of heroism than most scenarios offer.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "730dd63531807529",
+      "name": "Scene 1: The Call to Action",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "b594dc63f746c931",
+          "name": "Scene 1",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p><strong>Location:</strong> Clearwine Ford, the Ernaldori clan steading.</p>\n<p>Zarah sends the party out. The murdered farmers were Ark and Datha; the survivor is Berah, who recognized Danakos by his distinctive bronze armband.</p>\n<p>Zarah uses the word <em>murdered</em>, not killed. She means it precisely. The distinction between a death in a raid gone wrong and the deliberate killing of the innocent is one every Heortling understands without being taught.</p>\n<h3>Contests</h3>\n<ul>\n<li><strong>Questioning Berah and Zarah:</strong> Straightforward (5). Success gives names and direction of travel. 2+ degree victory reveals the tracks change direction partway through \u2014 the herd initially headed toward Greydog lands, then turned northwest without explanation.</li>\n</ul>\n<p>Plant the unexplained change of direction as a question the players carry into the badlands.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "bb8e5bd7a8e2bba0",
+      "name": "Scene 7: The Tower \u2014 Danakos and Idrima",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "b6be3f776ed9bc01",
+          "name": "Scene 7",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>Inside the tower ruins. Carcasses of three or four cattle near the base of the central stone. Danakos kneels in the center, sword across his knees, praying in a low continuous murmur. Idrima stands at the far end, watching with patient, worn-stone stillness. The sprul-pa are everywhere.</p>\n<h3>The Immediate Problem</h3>\n<p>Danakos attacks the moment he sees them. He has no capacity for recognition or negotiation \u2014 Idrima's influence has burned that away.</p>\n<h3>The Deeper Problem</h3>\n<p>Simply defeating Danakos does not resolve the scene. Idrima is still present. Something needs to happen with her.</p>\n<h3>Running the Scene</h3>\n<p>Someone will engage Danakos in combat. Someone else \u2014 ideally Yanioth or Vishi \u2014 should have the opportunity to turn away from the fight and face Idrima directly.</p>\n<p>Idrima does not attack unless attacked. She watches. If a PC approaches non-violently, she focuses on them completely.</p>\n<h3>Idrima's Communication</h3>\n<p>She does not use words. Vishi hears her as a subterranean rumble that resolves into language. Yanioth feels her intent through the Earth Rune like a hand placed flat on stone. Anyone else perceives only immensity and age and hunger.</p>\n<p>What she communicates: <em>I was here before you. I will be here after. I want to be remembered. I am tired of silence. Someone speak my name.</em></p>\n<h3>The Offer</h3>\n<p>If a PC sincerely offers secondary devotion \u2014 \"I will remember you, I will make offerings, I will speak your name to others\" \u2014 Idrima accepts. If a roll is desired: PC's most relevant Rune (Earth, Fertility, or Harmony) vs. <strong>Base (10)</strong>. She is not a hard sell. She just wants someone to mean it.</p>\n<h3>When She Accepts</h3>\n<ul>\n<li>Her influence withdraws from Danakos. He collapses, suddenly himself again.</li>\n<li>Every sprul-pa dissolves simultaneously.</li>\n<li>The pressure in the air lifts.</li>\n<li>She places one cold stone hand briefly against the offering PC's forehead. Then she sinks slowly back into the earth. The ground seals without a seam.</li>\n</ul>\n<p>She is not gone. She is just home. She will be reachable through offering from now on.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "0622460a7efe9336",
+      "name": "Scene 9: The Road Home",
+      "folder": "0cfd37726516f5b4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "2f1d301609fdcfc9",
+          "name": "Scene 9",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>Use this scene for quiet conversation. Let the players process what happened, what they discovered, what it means.</p>\n<p><strong>Zarah's reaction</strong> will depend on what the party brings back, but she will be genuinely grieved about Ark and Datha, and she will want to know their families are provided for.</p>\n<p>If the party explains Idrima's involvement, Zarah will sit with that quietly. Her steading is on land that Idrima once protected. That is not a coincidence she will set aside easily. The god who kept her herds safe before her grandparents were born has been starving in the earth beneath her feet.</p>\n<p>The long threads \u2014 Danakos's judgment, the Greydog weregild negotiations, Idrima's renewed presence, Varanik's possible healing \u2014 are not resolved here. They belong to future play. But they should feel live and real as the party rides home.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "027336efa0f88c50",
+      "name": "The Stone Carvings (Player Handout)",
+      "folder": "67800c62a82dedc4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "915bedfb372cce67",
+          "name": "What the Carvings Show",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>The carvings inside the tower entrance are ancient \u2014 older than anything you learned in your initiation. The style is pre-Heortling, the symbols worn smooth by centuries of wind.</p>\n<p>You can make out: the Earth Rune, repeated in a border around the doorway. Cattle \u2014 many of them, rendered with unusual care, each one distinct. And at the center of the largest panel, a tall woman with her hands open, palms upward. She stands on ground from which roots and grain grow. Around her feet, wolves turn away.</p>\n<p>This was someone's temple once. Someone who protected herds.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    },
+    {
+      "_id": "e1377cf12abc032a",
+      "name": "What Lannike's Ghost Said (Player Handout)",
+      "folder": "67800c62a82dedc4",
+      "flags": {},
+      "pages": [
+        {
+          "_id": "8b07cf3414aec107",
+          "name": "Lannike's Account",
+          "type": "text",
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "text": {
+            "content": "\n<p>She speaks quietly. She has been waiting to say this.</p>\n<p>Danakos had a dream the night after the raid. She does not know what was in it. She only knows that when he woke, he was different \u2014 distant, certain, obsessive in a way that had nothing to do with him. He turned the herd northwest. When she tried to turn them back toward Greydog lands, to undo what could still be undone, he killed her.</p>\n<p>She wants you to know: the others did not want to go along. They were afraid. She does not blame them. She tried to do what they could not bring themselves to do.</p>\n<p>She wants her family to know what happened to her. She wants the truth of what Danakos did to be known \u2014 not for revenge, but because the truth belongs to the people who have to live with what comes next.</p>\n<p>She asks you to make sure things are made as right as they still can be. Then she goes.</p>",
+            "format": 1
+          },
+          "flags": {}
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "_id": "990f7554b98515f2",
+      "name": "Degrees of Victory/Defeat",
+      "folder": "22c3ffdc1dcb3a40",
+      "description": "QuestWorlds degree outcomes and narrative penalties. Use for reference, not random generation.",
+      "formula": "1",
+      "replacement": true,
+      "displayRoll": true,
+      "results": [
+        {
+          "_id": "8dd573dcc108c99d",
+          "type": 0,
+          "text": "0\u00b0 \u2014 Victory at a price / Defeat with a silver lining. Narrative penalty: \u20135.",
+          "range": [
+            0,
+            0
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "76f1fdb0f9406d59",
+          "type": 0,
+          "text": "1\u00b0 \u2014 Clear outcome, lasting but manageable effect. Narrative penalty: \u201310.",
+          "range": [
+            1,
+            1
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "a8c4091f34b6fd82",
+          "type": 0,
+          "text": "2\u00b0 \u2014 Significant outcome, lasting days or weeks. Narrative penalty: \u201315.",
+          "range": [
+            2,
+            2
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "1ff703fe48f9d7dd",
+          "type": 0,
+          "text": "3\u00b0 \u2014 Major outcome, story-changing. Narrative penalty: \u201320.",
+          "range": [
+            3,
+            3
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "5ea1b49e0e37ada4",
+          "type": 0,
+          "text": "4\u00b0 \u2014 Complete victory or total defeat. Removed from scene.",
+          "range": [
+            4,
+            4
+          ],
+          "drawn": false
+        }
+      ],
+      "flags": {}
+    },
+    {
+      "_id": "9d48cf11f8a8e130",
+      "name": "Resistance Scale",
+      "folder": "22c3ffdc1dcb3a40",
+      "description": "Quick reference for QuestWorlds resistance TNs.",
+      "formula": "1",
+      "replacement": true,
+      "displayRoll": true,
+      "results": [
+        {
+          "_id": "a2a3ad031f5dc4af",
+          "type": 0,
+          "text": "Simple / Easy / Routine \u2014 TN 0",
+          "range": [
+            0,
+            0
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "404b73e2886ee455",
+          "type": 0,
+          "text": "Straightforward \u2014 TN 5",
+          "range": [
+            5,
+            5
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "181ed1fd5de793d5",
+          "type": 0,
+          "text": "Base \u2014 TN 10",
+          "range": [
+            10,
+            10
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "fae4c1e3d8ed51e3",
+          "type": 0,
+          "text": "Challenging \u2014 TN 15",
+          "range": [
+            15,
+            15
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "311ab28a50bebfa1",
+          "type": 0,
+          "text": "Hard \u2014 TN 20",
+          "range": [
+            20,
+            20
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "eb65557a135655ee",
+          "type": 0,
+          "text": "Punishing \u2014 TN 25 (5M)",
+          "range": [
+            25,
+            25
+          ],
+          "drawn": false
+        },
+        {
+          "_id": "e36ead30d9e4043a",
+          "type": 0,
+          "text": "Exceptional \u2014 TN 30 (10M)",
+          "range": [
+            30,
+            30
+          ],
+          "drawn": false
+        }
+      ],
+      "flags": {}
+    }
+  ],
+  "folders": [
+    {
+      "_id": "28cb026ed52a3f53",
+      "name": "GM Reference",
+      "type": "JournalEntry",
+      "folder": null,
+      "sorting": "a",
+      "color": "#2a4a7c",
+      "flags": {}
+    },
+    {
+      "_id": "22c3ffdc1dcb3a40",
+      "name": "Tables",
+      "type": "RollTable",
+      "folder": null,
+      "sorting": "a",
+      "color": "#5a5a5a",
+      "flags": {}
+    },
+    {
+      "_id": "1fdada47a75824fe",
+      "name": "Player Characters",
+      "type": "Actor",
+      "folder": null,
+      "sorting": "a",
+      "color": "#4a7c59",
+      "flags": {}
+    },
+    {
+      "_id": "37ffa656767042b3",
+      "name": "NPCs",
+      "type": "Actor",
+      "folder": null,
+      "sorting": "a",
+      "color": "#7c4a4a",
+      "flags": {}
+    },
+    {
+      "_id": "33f64ffbc2890013",
+      "name": "Reward Items",
+      "type": "Item",
+      "folder": null,
+      "sorting": "a",
+      "color": "#7c6a2a",
+      "flags": {}
+    },
+    {
+      "_id": "67800c62a82dedc4",
+      "name": "Player Handouts",
+      "type": "JournalEntry",
+      "folder": null,
+      "sorting": "a",
+      "color": "#2a7c6a",
+      "flags": {}
+    },
+    {
+      "_id": "0cfd37726516f5b4",
+      "name": "Scenes",
+      "type": "JournalEntry",
+      "folder": null,
+      "sorting": "a",
+      "color": "#4a2a7c",
+      "flags": {}
+    }
+  ],
+  "scenes": [],
+  "playlists": [],
+  "cards": [],
+  "macros": []
+}

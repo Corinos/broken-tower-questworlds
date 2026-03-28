@@ -1,0 +1,218 @@
+{
+  "_id": "b4ce74bbb22c1325",
+  "name": "Sorala, Daughter of Toria",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "283d8330602197fd",
+      "name": "Truth Rune (Lhankor Mhy)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "c910c0322afce13e",
+      "name": "Reconstruction",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "283d8330602197fd",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "f447b41bb919a66e",
+      "name": "Spirit Sight",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "283d8330602197fd",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "83b14c24c6a7e9af",
+      "name": "Ancient Lore",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "283d8330602197fd",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "1fd759c14aa9341e",
+      "name": "Earth Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "ef35edc49bf14c6d",
+      "name": "Heortling",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "29bcee4b573580e8",
+      "name": "Fast Talk",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "ef35edc49bf14c6d",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "c69b8e55c205ab75",
+      "name": "First Aid",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "ef35edc49bf14c6d",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "b2cbf0511df457bc",
+      "name": "Curious",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "81ec3a1c1adf77b4",
+      "name": "Devotion (Lhankor Mhy)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "f162482626f63637",
+      "name": "Loyalty (Ernaldori Clan)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "1fdada47a75824fe",
+  "flags": {},
+  "system": {
+    "occupation": "Sage / Investigator",
+    "community": "Ernaldori",
+    "homeland": "Sartar",
+    "storyPoints": {
+      "value": 3,
+      "max": 3
+    },
+    "experience": {
+      "value": 0,
+      "advances": 0
+    },
+    "resolutionPoints": {
+      "value": 0,
+      "max": 5
+    },
+    "penaltyTotal": 0,
+    "bonusTotal": 0,
+    "notes": "<p>Reconstruction (TN 30 = 10M) reads past events at Lannike's campsite, tower, cattle carcasses. Ancient Lore (TN 28 = 8M): vs. Challenging (15) identifies Idrima; vs. Hard (20) reveals the proper rite.</p>"
+  }
+}

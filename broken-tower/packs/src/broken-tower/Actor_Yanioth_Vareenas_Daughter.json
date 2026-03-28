@@ -1,0 +1,218 @@
+{
+  "_id": "15d1c5a0b8aaf9e0",
+  "name": "Yanioth, Vareena's Daughter",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "188ad02f7d40a6ac",
+      "name": "Earth Rune (Ernalda)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "28c81803b252798d",
+      "name": "Summon/Command Earth Elemental",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "188ad02f7d40a6ac",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "4e6d8eea63a9a497",
+      "name": "Heal",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "188ad02f7d40a6ac",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3fbe4fb95b66a719",
+      "name": "Speak to Earth Spirits",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "188ad02f7d40a6ac",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "9d481e13709e0a46",
+      "name": "Fertility Rune",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "294417afe3e47194",
+      "name": "Harmony Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "ae405af5bd2c5696",
+      "name": "Heortling Warrior",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "0429a7c2f5463f25",
+      "name": "Battle Axe",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "ae405af5bd2c5696",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "2db8bd49fe3f2991",
+      "name": "Shield",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "ae405af5bd2c5696",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "d4ee4eb5a96a69aa",
+      "name": "Devotion (Ernalda)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "29491d7b6f91754c",
+      "name": "Loyalty (Vasana / family)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "1fdada47a75824fe",
+  "flags": {},
+  "system": {
+    "occupation": "Earth Priestess / Warrior",
+    "community": "Ernaldori",
+    "homeland": "Sartar",
+    "storyPoints": {
+      "value": 3,
+      "max": 3
+    },
+    "experience": {
+      "value": 0,
+      "advances": 0
+    },
+    "resolutionPoints": {
+      "value": 0,
+      "max": 5
+    },
+    "penaltyTotal": 0,
+    "bonusTotal": 0,
+    "notes": "<p>Most naturally positioned to deal with Idrima. Earth Rune 5M speaks Idrima's language. Primary candidate for the devotion offer.</p><p><strong>Critical:</strong> If she summons her earth elemental near Idrima's sacred ground, Idrima may attempt to claim it: Yanioth Earth Rune (25) vs. Idrima (30). This is not hostility \u2014 it is simply what Idrima is.</p>"
+  }
+}

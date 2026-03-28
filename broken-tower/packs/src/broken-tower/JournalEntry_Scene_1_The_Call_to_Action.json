@@ -1,0 +1,22 @@
+{
+  "_id": "730dd63531807529",
+  "name": "Scene 1: The Call to Action",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "b594dc63f746c931",
+      "name": "Scene 1",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p><strong>Location:</strong> Clearwine Ford, the Ernaldori clan steading.</p>\n<p>Zarah sends the party out. The murdered farmers were Ark and Datha; the survivor is Berah, who recognized Danakos by his distinctive bronze armband.</p>\n<p>Zarah uses the word <em>murdered</em>, not killed. She means it precisely. The distinction between a death in a raid gone wrong and the deliberate killing of the innocent is one every Heortling understands without being taught.</p>\n<h3>Contests</h3>\n<ul>\n<li><strong>Questioning Berah and Zarah:</strong> Straightforward (5). Success gives names and direction of travel. 2+ degree victory reveals the tracks change direction partway through \u2014 the herd initially headed toward Greydog lands, then turned northwest without explanation.</li>\n</ul>\n<p>Plant the unexplained change of direction as a question the players carry into the badlands.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "97b624927981aa13",
+  "name": "Devotion (Idrima)",
+  "type": "ability",
+  "system": {
+    "rating": 13,
+    "abilityType": "standalone",
+    "keywordId": "",
+    "breakoutBonus": 0,
+    "isAugmenting": false,
+    "description": "<p>Secondary devotion to Idrima, an ancient earth goddess of herd protection. Functions as any Devotion passion. May support Earth or Fertility Rune abilities. Awarded to the PC who sincerely offered devotion at the tower.</p>"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "folder": "33f64ffbc2890013",
+  "flags": {}
+}

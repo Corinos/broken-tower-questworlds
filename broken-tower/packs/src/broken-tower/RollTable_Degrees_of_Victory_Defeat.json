@@ -1,0 +1,62 @@
+{
+  "_id": "990f7554b98515f2",
+  "name": "Degrees of Victory/Defeat",
+  "folder": "22c3ffdc1dcb3a40",
+  "description": "QuestWorlds degree outcomes and narrative penalties. Use for reference, not random generation.",
+  "formula": "1",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "8dd573dcc108c99d",
+      "type": 0,
+      "text": "0\u00b0 \u2014 Victory at a price / Defeat with a silver lining. Narrative penalty: \u20135.",
+      "range": [
+        0,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "76f1fdb0f9406d59",
+      "type": 0,
+      "text": "1\u00b0 \u2014 Clear outcome, lasting but manageable effect. Narrative penalty: \u201310.",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "a8c4091f34b6fd82",
+      "type": 0,
+      "text": "2\u00b0 \u2014 Significant outcome, lasting days or weeks. Narrative penalty: \u201315.",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "1ff703fe48f9d7dd",
+      "type": 0,
+      "text": "3\u00b0 \u2014 Major outcome, story-changing. Narrative penalty: \u201320.",
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "5ea1b49e0e37ada4",
+      "type": 0,
+      "text": "4\u00b0 \u2014 Complete victory or total defeat. Removed from scene.",
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false
+    }
+  ],
+  "flags": {}
+}

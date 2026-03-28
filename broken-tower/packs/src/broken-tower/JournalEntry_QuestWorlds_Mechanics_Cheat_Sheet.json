@@ -1,0 +1,22 @@
+{
+  "_id": "c1d7e67b4a55cb0e",
+  "name": "QuestWorlds Mechanics Cheat Sheet",
+  "folder": "28cb026ed52a3f53",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "eba508c69c9b78c8",
+      "name": "Mechanics Summary",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<h2>Core Resolution</h2>\n<p>Roll d20. Roll equal to or under your TN to succeed. Both hero and GM roll; compare results.</p>\n<h2>Contest Types</h2>\n<ul>\n<li><strong>Simple Contest:</strong> One roll each. Used for discrete challenges.</li>\n<li><strong>Sequence:</strong> Multiple exchanges tracking Resolve Points. Mooks yield after 1 RP lost; named NPCs start with 3.</li>\n</ul>\n<h2>Degrees of Victory/Defeat</h2>\n<table>\n<thead><tr><th>Degree</th><th>Meaning</th><th>Penalty</th></tr></thead>\n<tbody>\n<tr><td>0\u00b0</td><td>Victory at a price / defeat with a silver lining</td><td>\u20135</td></tr>\n<tr><td>1\u00b0</td><td>Clear outcome, lasting but manageable</td><td>\u201310</td></tr>\n<tr><td>2\u00b0</td><td>Significant, lasting days or weeks</td><td>\u201315</td></tr>\n<tr><td>3\u00b0</td><td>Major, story-changing</td><td>\u201320</td></tr>\n<tr><td>4\u00b0</td><td>Complete victory / total defeat</td><td>Removed from scene</td></tr>\n</tbody>\n</table>\n<h2>Augments</h2>\n<p>Roll augmenting ability vs. Base (10). Success = +3 to primary TN; roll \u2264 1/5 of TN = +6; failure = \u20133.</p>\n<h2>Mastery Notation</h2>\n<p>Ratings above 20 are written as XM. Raw storage: 5M = 25, 10M = 30, 8M = 28. The system displays these automatically.</p>\n<h2>Story Points</h2>\n<p>Spend to bump a roll result by one level. Refresh to 3 per session.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

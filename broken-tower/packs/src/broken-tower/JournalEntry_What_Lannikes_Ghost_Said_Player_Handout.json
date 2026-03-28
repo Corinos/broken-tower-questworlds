@@ -1,0 +1,22 @@
+{
+  "_id": "e1377cf12abc032a",
+  "name": "What Lannike's Ghost Said (Player Handout)",
+  "folder": "67800c62a82dedc4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "8b07cf3414aec107",
+      "name": "Lannike's Account",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>She speaks quietly. She has been waiting to say this.</p>\n<p>Danakos had a dream the night after the raid. She does not know what was in it. She only knows that when he woke, he was different \u2014 distant, certain, obsessive in a way that had nothing to do with him. He turned the herd northwest. When she tried to turn them back toward Greydog lands, to undo what could still be undone, he killed her.</p>\n<p>She wants you to know: the others did not want to go along. They were afraid. She does not blame them. She tried to do what they could not bring themselves to do.</p>\n<p>She wants her family to know what happened to her. She wants the truth of what Danakos did to be known \u2014 not for revenge, but because the truth belongs to the people who have to live with what comes next.</p>\n<p>She asks you to make sure things are made as right as they still can be. Then she goes.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

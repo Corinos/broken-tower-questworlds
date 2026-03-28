@@ -1,0 +1,22 @@
+{
+  "_id": "dd3265ba30864556",
+  "name": "Adventure Overview & Threads",
+  "folder": "28cb026ed52a3f53",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "75513b6cdb1227ca",
+      "name": "The Three Threads",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<h2>Thread One \u2014 Danakos</h2>\n<p>A bitter Greydog warrior with a legitimate grudge against the Colymar. He raided their cattle \u2014 a recognized act of interclan rivalry. But during the raid he killed two farmers: non-combatants, innocent people. This was not a heat-of-the-moment error. To every Heortling it is a profound violation of Honor, of the gods' vision for how people must treat one another. His companions rode with him, and that shared guilt sits on them.</p>\n<h2>Thread Two \u2014 Idrima</h2>\n<p>An ancient earth goddess, old enough that most Heortlings have forgotten her name. She noticed Danakos passing through her territory and visited him in a dream. She did not deceive him. She offered power and glory if he would bring the cattle to her sacred ground. She simply did not explain the cost. She is not evil. She is old, hungry for worship after centuries of neglect, and no more bound by Heortling notions of fair dealing than the wind or the stone.</p>\n<h2>Thread Three \u2014 The Surviving Greydogs and Lannike</h2>\n<p>When Danakos changed direction after his dream, his companions knew something was wrong. Lannike confronted him, trying to turn the herd back. He killed her. To the remaining Greydogs this was the second profound violation: he murdered a kinswoman. They fell back to the tower and made a stand against him. He killed them too, and Idrima drank the blood as tribute.</p>\n<h2>The Escalation the GM Must Convey</h2>\n<p>The players should feel the weight of each transgression in order. First: farmers killed during a raid. Second: a kinswoman murdered to silence her conscience. Third: companions killed at the tower when they tried to stop him. Each layer is worse than the last. By the time the players reach the tower they should understand that whatever Danakos has become, he crossed lines that most Heortlings would die rather than cross.</p>\n<h2>The Resolution the Scenario Points Toward</h2>\n<p>Idrima does not need to be defeated. She needs to be <em>engaged with</em>. She has been without worshippers for so long that any sincere offer of devotion is genuinely meaningful to her. The interesting question is not \"how do we stop her\" but \"what does it mean to make a deal with something this old, and who among us is willing to?\"</p>\n<p>Danakos is a tragedy. He was not strong enough to handle what Idrima opened in him. He is dangerous, insane, and needs to be stopped \u2014 but the players should understand by the end that he was used. That does not erase what he did. It makes it worse.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

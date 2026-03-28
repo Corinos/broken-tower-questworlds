@@ -1,0 +1,5 @@
+# LevelDB compiled packs — binary, not git-friendly
+packs/broken-tower/
+
+# Node modules
+node_modules/

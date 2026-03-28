@@ -1,0 +1,22 @@
+{
+  "_id": "0622460a7efe9336",
+  "name": "Scene 9: The Road Home",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "2f1d301609fdcfc9",
+      "name": "Scene 9",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>Use this scene for quiet conversation. Let the players process what happened, what they discovered, what it means.</p>\n<p><strong>Zarah's reaction</strong> will depend on what the party brings back, but she will be genuinely grieved about Ark and Datha, and she will want to know their families are provided for.</p>\n<p>If the party explains Idrima's involvement, Zarah will sit with that quietly. Her steading is on land that Idrima once protected. That is not a coincidence she will set aside easily. The god who kept her herds safe before her grandparents were born has been starving in the earth beneath her feet.</p>\n<p>The long threads \u2014 Danakos's judgment, the Greydog weregild negotiations, Idrima's renewed presence, Varanik's possible healing \u2014 are not resolved here. They belong to future play. But they should feel live and real as the party rides home.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

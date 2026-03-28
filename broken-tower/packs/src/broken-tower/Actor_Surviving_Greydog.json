@@ -1,0 +1,16 @@
+{
+  "_id": "934a3c42c94e7cee",
+  "name": "Surviving Greydog",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [],
+  "effects": [],
+  "folder": "37ffa656767042b3",
+  "flags": {},
+  "system": {
+    "resistanceRating": 13,
+    "resistanceLabel": "Straightforward (13)",
+    "npcType": "independent",
+    "notes": "<h3>Abilities</h3><ul><li>Heortling Warrior: 13</li><li>Honor: 13</li><li>Loyalty (Greydog Clan): 17</li><li>Shame (active consequence, degree 1 = \u201310): until reparations formally accepted</li></ul><p>Comes forward unprompted if party approaches without weapons drawn. Gives full account, offers reparations. Willing to return with party and testify at judgment.</p>"
+  }
+}

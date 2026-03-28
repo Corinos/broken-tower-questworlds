@@ -1,0 +1,17 @@
+{
+  "_id": "e4bc897910379904",
+  "name": "Pre-Heortling Deity Lore",
+  "type": "ability",
+  "system": {
+    "rating": 0,
+    "abilityType": "breakout",
+    "keywordId": "",
+    "breakoutBonus": 3,
+    "isAugmenting": false,
+    "description": "<p>Breakout under Truth Rune. Awarded to Sorala if she identified Idrima through Ancient Lore. There are other forgotten gods out there.</p>"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "folder": "33f64ffbc2890013",
+  "flags": {}
+}

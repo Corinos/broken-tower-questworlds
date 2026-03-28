@@ -1,0 +1,252 @@
+{
+  "_id": "127bcc7d2e40813a",
+  "name": "Harmast, Son of Baranthos",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "bfc754fc21a3af4a",
+      "name": "Air Rune (Orlanth Rex)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "f9f7ca1f3a7311bb",
+      "name": "Voice of Command",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "bfc754fc21a3af4a",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "8ed8aa5f734b13f0",
+      "name": "Inspire Followers",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "bfc754fc21a3af4a",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "daa8962ae1ca4781",
+      "name": "Man Rune",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "d9e6e89ec39ce857",
+      "name": "Movement Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3370fcc663b4d2aa",
+      "name": "Heortling Warrior",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "c7d545467654c7f2",
+      "name": "Spear & Shield",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "3370fcc663b4d2aa",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3950791027343132",
+      "name": "Farmer / Clan Leader",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "9077b0b31f867400",
+      "name": "Negotiate",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "3950791027343132",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "e3b5332bd17c44eb",
+      "name": "Clan Lore",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "3950791027343132",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "b79269a52fedb1b8",
+      "name": "Honor",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "9dc864aaab8ec436",
+      "name": "Devotion (Orlanth)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "cd9e2ecb437345b9",
+      "name": "Loyalty (Ernaldori Clan)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "1fdada47a75824fe",
+  "flags": {},
+  "system": {
+    "occupation": "Noble Farmer / Clan Leader",
+    "community": "Ernaldori",
+    "homeland": "Sartar",
+    "storyPoints": {
+      "value": 3,
+      "max": 3
+    },
+    "experience": {
+      "value": 0,
+      "advances": 0
+    },
+    "resolutionPoints": {
+      "value": 0,
+      "max": 5
+    },
+    "penaltyTotal": 0,
+    "bonusTotal": 0,
+    "notes": "<p>Social anchor. Clan Lore (TN 20) recognizes Danakos broke deep taboos. Negotiate (TN 22) is the best tool for the surviving Greydog. Most likely to be suspicious of any deal with Idrima.</p>"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "42e188781ee8d32c",
+  "name": "Scene 2: The Road into the Badlands",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "27cf5b98cc4a128b",
+      "name": "Scene 2",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>Travel and atmosphere. Sixty cattle leave clear tracks \u2014 tracking is <strong>Routine (0)</strong> for anyone with a relevant ability.</p>\n<p>Vishi's Fetch, scouting in the spirit world, perceives something unusual: local earth-spirits are subdued and quiet, as though something much larger is present in the background. He cannot identify it yet. He knows it is old.</p>\n<p><strong>Optional weather complication:</strong> A late-season squall. Anyone not mounted contests their Warrior keyword against Straightforward (5) or takes \u20135 to their next physical action.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

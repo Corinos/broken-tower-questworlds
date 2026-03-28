@@ -1,0 +1,82 @@
+{
+  "_id": "9d48cf11f8a8e130",
+  "name": "Resistance Scale",
+  "folder": "22c3ffdc1dcb3a40",
+  "description": "Quick reference for QuestWorlds resistance TNs.",
+  "formula": "1",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "a2a3ad031f5dc4af",
+      "type": 0,
+      "text": "Simple / Easy / Routine \u2014 TN 0",
+      "range": [
+        0,
+        0
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "404b73e2886ee455",
+      "type": 0,
+      "text": "Straightforward \u2014 TN 5",
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "181ed1fd5de793d5",
+      "type": 0,
+      "text": "Base \u2014 TN 10",
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "fae4c1e3d8ed51e3",
+      "type": 0,
+      "text": "Challenging \u2014 TN 15",
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "311ab28a50bebfa1",
+      "type": 0,
+      "text": "Hard \u2014 TN 20",
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "eb65557a135655ee",
+      "type": 0,
+      "text": "Punishing \u2014 TN 25 (5M)",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false
+    },
+    {
+      "_id": "e36ead30d9e4043a",
+      "type": 0,
+      "text": "Exceptional \u2014 TN 30 (10M)",
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false
+    }
+  ],
+  "flags": {}
+}

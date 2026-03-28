@@ -1,0 +1,22 @@
+{
+  "_id": "3bcd4ee04b4e4c3b",
+  "name": "Scene 5: The Cattle and the Surviving Greydog",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "6789a8b7d03cebbe",
+      "name": "Scene 5",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p><strong>Location:</strong> A hollow two kilometers from the tower. The bulk of the herd is here, restless and distressed. Three or four cattle are missing \u2014 taken to the tower.</p>\n<p>The Surviving Greydog is hiding in the rocks nearby. If the party approaches without weapons drawn, they come forward and give their full account unprompted, then offer reparations.</p>\n<h3>Harmast's Clan Lore</h3>\n<p>vs. <strong>Base (10)</strong>. Assesses the reparation offer. 2+ degree victory confirms: the surviving Greydog's forthcoming posture significantly changes the legal picture \u2014 this opens the path to weregild negotiation rather than blood feud.</p>\n<p>The bodies of the dead Greydogs are visible near the tower entrance. Sorala's Reconstruction shows Danakos killing them with the same flat, affectless certainty she saw at Lannike's campsite. The sprul-pa watched. He was praying while he did it.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

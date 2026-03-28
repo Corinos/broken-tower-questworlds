@@ -1,0 +1,42 @@
+{
+  "id": "broken-tower-questworlds",
+  "title": "The Broken Tower — QuestWorlds",
+  "description": "A QuestWorlds conversion of The Broken Tower scenario from the RuneQuest: Roleplaying in Glorantha Quickstart. Includes pregenerated heroes, all NPCs, scene-by-scene GM journals, player handouts, and quick-reference tables as a single importable Adventure document.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Scott",
+      "flags": {}
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "questworlds",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.2.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "broken-tower",
+      "label": "The Broken Tower",
+      "path": "packs/broken-tower",
+      "type": "Adventure",
+      "system": "questworlds",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    }
+  ],
+  "flags": {}
+}

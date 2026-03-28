@@ -1,0 +1,231 @@
+{
+  "_id": "e0cc9ddf104a30b7",
+  "name": "Vishi Dunn",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "943fd456ed050155",
+      "name": "Spirit Rune (Daka Fal)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "bb89a75e35d0eb37",
+      "name": "Spirit Combat",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "943fd456ed050155",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "96ab318c9796f99e",
+      "name": "Summon Ancestor Spirit",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "943fd456ed050155",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "a4c3df0b6788f2c7",
+      "name": "Speak with Dead",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "943fd456ed050155",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "20121d879d8f72c4",
+      "name": "Illusion Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "5bf698b832d0d815",
+      "name": "Water Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "30d2d01e49a37c29",
+      "name": "Praxian Shaman",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "63656c56176bc849",
+      "name": "Fetch (spirit companion)",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "30d2d01e49a37c29",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "764ba66fd9c77bb1",
+      "name": "Sensing Hidden Spirits",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "30d2d01e49a37c29",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "76f50e76a6175a67",
+      "name": "Devotion (Daka Fal)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "d430db8c5366484d",
+      "name": "Cousin Monkey (Tracking +5)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "a4a711894aad1d74",
+      "name": "Outsider (Praxian among Heortlings)",
+      "type": "flaw",
+      "system": {
+        "rating": 13,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "1fdada47a75824fe",
+  "flags": {},
+  "system": {
+    "occupation": "Praxian Shaman (Assistant)",
+    "community": "Bison Tribe",
+    "homeland": "Prax",
+    "storyPoints": {
+      "value": 3,
+      "max": 3
+    },
+    "experience": {
+      "value": 0,
+      "advances": 0
+    },
+    "resolutionPoints": {
+      "value": 0,
+      "max": 5
+    },
+    "penaltyTotal": 0,
+    "bonusTotal": 0,
+    "notes": "<p>Essential at Lannike's campsite. Fetch perceives Idrima's influence \u2014 subdued earth-spirits, silence where animal spirits should be.</p><p>Speak with Dead vs. Base (10) raises Lannike. Spirit Rune vs. Challenging (15) reaches Varanik's mind. Spirit Rune vs. Punishing (25 = 5M) severs Idrima's thread in Danakos.</p><p><strong>Mount:</strong> Llama.</p>"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_id": "46f8ec9f5b3babb9",
+  "name": "Idrima's Blessing",
+  "type": "benefit",
+  "system": {
+    "bonus": 0,
+    "benefitType": "other",
+    "expiresOn": "",
+    "description": "<p>Narrative benefit. The GM should occasionally manifest Idrima's favor tangibly: a herd that should have sickened doesn't, a predator that turns away, a dream that warns of danger to livestock or community.</p>"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "folder": "33f64ffbc2890013",
+  "flags": {}
+}

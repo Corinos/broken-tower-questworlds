@@ -1,0 +1,22 @@
+{
+  "_id": "e9c1739e5a9d006a",
+  "name": "Scene 6: Varanik",
+  "folder": "0cfd37726516f5b4",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "b7f7107400c795a0",
+      "name": "Scene 6",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<p>Varanik drops from the wall or charges from cover. Run as a quick sequence \u2014 two or three exchanges. Goal: stop him. Incapacitating without lethal force requires a specific prize, at +5 to the resistance.</p>\n<h3>After He Is Down</h3>\n<p>Vishi's Spirit Rune vs. <strong>Challenging (15)</strong>: fragments \u2014 <em>woman in the earth, cold hands, she took something, she's still hungry.</em> 2+ degree victory: a clear image of the stone carvings inside the tower entrance.</p>\n<h3>The Stone Carvings</h3>\n<p>Ancient Earth Rune motifs, cattle, a tall woman with her hands open.</p>\n<p>Sorala's Ancient Lore vs. <strong>Challenging (15)</strong>: a pre-Heortling herd goddess. vs. <strong>Hard (20)</strong>: the traditional offering \u2014 blood of a willing sacrifice, freely given, and a spoken promise of remembrance. The difference between what Danakos has been doing (slaughter, compulsion) and the proper rite (willing gift, sincere devotion) is significant. Idrima knows the difference.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

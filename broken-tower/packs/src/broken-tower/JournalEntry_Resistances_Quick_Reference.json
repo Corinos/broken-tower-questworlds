@@ -1,0 +1,22 @@
+{
+  "_id": "50d487c393d2d378",
+  "name": "Resistances Quick Reference",
+  "folder": "28cb026ed52a3f53",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "7e8e551e4bb8f00c",
+      "name": "Resistance Scale & Scene Resistances",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<h2>General Resistance Scale</h2>\n<table>\n<thead><tr><th>Name</th><th>TN</th></tr></thead>\n<tbody>\n<tr><td>Simple / Easy / Routine</td><td>0</td></tr>\n<tr><td>Straightforward</td><td>5</td></tr>\n<tr><td>Base</td><td>10</td></tr>\n<tr><td>Challenging</td><td>15</td></tr>\n<tr><td>Hard</td><td>20</td></tr>\n<tr><td>Punishing</td><td>25 (5M)</td></tr>\n<tr><td>Exceptional</td><td>30 (10M)</td></tr>\n</tbody>\n</table>\n<h2>Scene-Specific Resistances</h2>\n<table>\n<thead><tr><th>Challenge</th><th>TN</th></tr></thead>\n<tbody>\n<tr><td>Tracking the raiders</td><td>Routine (0)</td></tr>\n<tr><td>Initial questioning at Clearwine</td><td>Straightforward (5)</td></tr>\n<tr><td>Burial rite for Lannike</td><td>Base (10)</td></tr>\n<tr><td>Calming Lannike's ghost</td><td>Base (10)</td></tr>\n<tr><td>Sorala reading Lannike's campsite</td><td>Base (10)</td></tr>\n<tr><td>Sorala reading the tower approach</td><td>Base (10)</td></tr>\n<tr><td>Sorala identifying Idrima (basic)</td><td>Challenging (15)</td></tr>\n<tr><td>Sorala identifying proper rite</td><td>Hard (20)</td></tr>\n<tr><td>Rock lizard pack</td><td>Base (17 as mook group)</td></tr>\n<tr><td>Varanik (combat sequence)</td><td>Hard (22, his sword)</td></tr>\n<tr><td>Danakos (combat sequence)</td><td>Hard (22, his sword; +1 resolve from Idrima)</td></tr>\n<tr><td>Severing Idrima's thread in Danakos</td><td>Punishing (5M = 25)</td></tr>\n<tr><td>Idrima (devotion offer)</td><td>Base (10)</td></tr>\n<tr><td>Idrima (combat \u2014 strongly inadvisable)</td><td>Exceptional (10M = 30+)</td></tr>\n</tbody>\n</table>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}

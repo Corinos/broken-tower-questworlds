@@ -1,0 +1,22 @@
+{
+  "_id": "b096704b0b335de5",
+  "name": "Rewards & Consequences",
+  "folder": "28cb026ed52a3f53",
+  "flags": {},
+  "pages": [
+    {
+      "_id": "e20dc339ae520563",
+      "name": "Rewards",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "\n<h2>Story Points</h2>\n<p>Refresh to 3 at the end of the session.</p>\n<h2>XP</h2>\n<p>1 per PC for each contest they lost during the session.</p>\n<h2>Idrima's Blessing (PC who made the devotion offer)</h2>\n<ul>\n<li>Add <strong>Devotion (Idrima)</strong> at 13 to the character sheet.</li>\n<li>Add breakout under primary Earth or Fertility Rune: <strong>Idrima's Protection (+5)</strong> \u2014 usable when protecting cattle, herds, or grazing communities.</li>\n<li>The GM should occasionally create situations where Idrima's favor manifests tangibly.</li>\n</ul>\n<h2>Harmast / Clan Benefits</h2>\n<ul>\n<li>If Danakos returned alive for proper judgment: +5 to Loyalty (Colymar) and a lasting positive relationship with Zarah's household.</li>\n<li>If reparations formally received and relayed: +3 to Negotiate breakout.</li>\n</ul>\n<h2>Sorala</h2>\n<ul>\n<li>If she identified Idrima through Ancient Lore: add <strong>Pre-Heortling Deity Lore (+3)</strong> as a breakout under Truth Rune.</li>\n</ul>\n<h2>The Reparations Thread (Future Play)</h2>\n<p>The surviving Greydog's offer of reparations, and the notification owed to the families of the dead Greydogs, are ongoing obligations. The GM should track these and bring them back into play.</p>",
+        "format": 1
+      },
+      "flags": {}
+    }
+  ]
+}
