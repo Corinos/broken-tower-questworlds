@@ -1,0 +1,435 @@
+{
+  "_id": "4cb660344e58764c",
+  "name": "Vostor, Son of Pyjeem",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "6e78c6e78aa5adaa",
+      "name": "Moon Rune (Seven Mothers)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "ff3c5ae49b4ab909",
+      "name": "Mindblast",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "6e78c6e78aa5adaa",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": "Seven Mothers Rune magic. Targeted mental assault \u2014 bypasses physical defenses."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "f3bd70d18566c2d3",
+      "name": "Madness",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "6e78c6e78aa5adaa",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": "Seven Mothers Rune magic. Inflicts temporary insanity."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "2ae059793c914b7c",
+      "name": "Soul Sight",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "6e78c6e78aa5adaa",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": "Seven Mothers Rune magic. See the souls and magic of others."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "b36e6b195beda819",
+      "name": "Kopis",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "adbed32bad15c657",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "9fccd17d32705d54",
+      "name": "Large Shield",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "adbed32bad15c657",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "1eada83d64f8fab4",
+      "name": "Battle Tactics",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "adbed32bad15c657",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "7ac3616ddd3af0e5",
+      "name": "Lunar Soldier",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "5e331508e03f7236",
+      "name": "Lunar Tarsh Lore",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "7ac3616ddd3af0e5",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3b5dfe30d65c118f",
+      "name": "Intrigue",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "7ac3616ddd3af0e5",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "d878f2b67db75257",
+      "name": "Disorder Rune",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3f5788340953f958",
+      "name": "Illusion Rune",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "4221acaddd809d0e",
+      "name": "Air Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "cb7cd1c96a0d44d6",
+      "name": "Earth Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "65bf620807c4d8e1",
+      "name": "Loyalty (Fazzur Wideread)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "178ca6221fefaa82",
+      "name": "Honor",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "4556731b093ddfed",
+      "name": "Devotion (Seven Mothers)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "6954b9190834a47b",
+      "name": "Love (Family)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "e659ca1446982384",
+      "name": "Loyalty (Dunstop)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "c9856e9aee71861f",
+      "name": "Loyalty (Red Emperor)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "db0a81ab9050831d",
+      "name": "Hate (King Pharandos)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "85b2e56214e613ca",
+      "name": "Fear (Harrek the Berserk)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "4f982fbde07a311e",
+      "name": "Fear (Dragons)",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "42000e28541d3c58",
+      "name": "Scarred (Harrek's wounds \u2014 right face and arm)",
+      "type": "flaw",
+      "system": {
+        "rating": 13,
+        "description": "Ragged scars across the right side of his face and right arm. Healed but conspicuous. A constant reminder of Pennel Ford."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "1fdada47a75824fe",
+  "flags": {},
+  "system": {
+    "occupation": "Lunar Deserter / Heavy Infantry",
+    "community": "Dunstop, Lunar Tarsh",
+    "homeland": "Lunar Tarsh",
+    "storyPoints": {
+      "value": 3,
+      "max": 3
+    },
+    "experience": {
+      "value": 0,
+      "advances": 0
+    },
+    "resolutionPoints": {
+      "value": 0,
+      "max": 5
+    },
+    "penaltyTotal": 0,
+    "bonusTotal": 0,
+    "notes": "<p>Former Lunar heavy infantry, now a deserter. Renounced allegiance to the Empire after a purge targeting officers loyal to Fazzur Wideread. Scarred across the right face and arm by Harrek the Berserk at Pennel Ford.</p><p><strong>Combat role:</strong> Second-best combatant after Vasana. Kopis and Large Shield (both TN 22) make him a strong defensive fighter. Battle Tactics (TN 20) contributes tactically beyond direct combat.</p><p><strong>Seven Mothers magic:</strong> Mindblast (TN 30 = 10M) is his most powerful ability \u2014 targeted mental assault that bypasses physical defenses. Useful against sprul-pa or to incapacitate Danakos non-lethally. Madness and Soul Sight are situational.</p><p><strong>Idrima dynamic:</strong> His Illusion and Disorder Runes at 17 give him an unusual perspective. Least religiously invested in Heortling tradition \u2014 may engage with Idrima on more pragmatic terms than the others.</p><p><strong>Loyalty (Fazzur Wideread) 5M:</strong> His strongest passion and defining trait. Loyalty to a competent, honorable general over a corrupt empire is what got him nearly killed and drove him to desert.</p><p><strong>Social tension:</strong> His Lunar background creates friction with Harmast especially. His Honor 17 and genuine desertion make him trustworthy, but Heortlings may take time to accept him. Worth playing out.</p>"
+  }
+}

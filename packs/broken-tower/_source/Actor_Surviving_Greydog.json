@@ -1,0 +1,84 @@
+{
+  "_id": "934a3c42c94e7cee",
+  "name": "Surviving Greydog",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "b147e3bd0df5e557",
+      "name": "Heortling Warrior",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "1b7d416b3e2ffe70",
+      "name": "Honor",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "dca2a721d5d62478",
+      "name": "Loyalty (Greydog Clan)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "711e34bec94bb9c8",
+      "name": "Shame",
+      "type": "consequence",
+      "system": {
+        "degree": 1,
+        "penalty": -5,
+        "source": "Participation in the raid",
+        "recovering": false,
+        "description": "Active consequence. \u201310 to all actions until reparations are formally accepted by the Ernaldori."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "37ffa656767042b3",
+  "flags": {},
+  "system": {
+    "resistanceRating": 13,
+    "resistanceLabel": "Straightforward (13)",
+    "npcType": "independent",
+    "notes": "<p>Does not wait to be questioned. If party approaches without weapons drawn, comes forward first. Gives name, Danakos's name, names of those killed, and a full account. Then offers reparations. This is Heortling obligation, not strategy.</p><p>Does not understand Idrima's involvement theologically. Not using it as an excuse \u2014 their responsibility for the raid belongs to them regardless.</p><p>Willing to return with the party and testify at judgment.</p>"
+  }
+}

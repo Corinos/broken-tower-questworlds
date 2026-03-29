@@ -1,0 +1,187 @@
+{
+  "_id": "d50ebdf8ddb2e592",
+  "name": "Danakos, Son of Egrost",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "15d38d727b147419",
+      "name": "Air Rune (Orlanth Adventurous)",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "f21e0ac8e2f991b8",
+      "name": "Sword",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "15d38d727b147419",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "d12496e223bd9dd5",
+      "name": "Tactics",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "15d38d727b147419",
+        "breakoutBonus": 3,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "fbe6b0641846b362",
+      "name": "Heortling Warrior",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "11ae3f2c740b0adf",
+      "name": "Death Rune",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "effb8318e21c10f4",
+      "name": "Hate (Colymar / Ernaldori)",
+      "type": "ability",
+      "system": {
+        "rating": 25,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "10e2f872a2d0183c",
+      "name": "Fanaticism",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "+5 to any one combat roll per scene (spirit magic)."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "372e6765b8bee737",
+      "name": "Bladesharp",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "+3 to sword roll (spirit magic). Makes effective sword TN 25."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "9a3babfdec41b03d",
+      "name": "Demoralize",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "Spirit magic. Contested vs. target's best Rune. Demoralizes one PC."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "68365a091ecabb67",
+      "name": "Idrima's Influence",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "While on sacred ground and Idrima is active, grants a 4th Resolve Point. Cannot be removed by combat \u2014 only by Idrima withdrawing or Spirit Rune vs. Punishing (5M = 25)."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "37ffa656767042b3",
+  "flags": {},
+  "system": {
+    "resistanceRating": 22,
+    "resistanceLabel": "Hard (22) \u2014 sword",
+    "npcType": "master",
+    "notes": "<p><strong>Resolve Points:</strong> 3 (+1 from Idrima = 4 effective while on sacred ground).</p><p>Fights without self-preservation. Attacks nearest threat with everything. No disengagement, no healing \u2014 he is being used as a weapon by something that does not care if he survives.</p><p>Not the villain \u2014 the second victim. Remembers everything when Idrima withdraws. Does not reach for excuses.</p>"
+  }
+}

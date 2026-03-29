@@ -1,0 +1,101 @@
+{
+  "_id": "4e022825eea737a5",
+  "name": "Varanik, the Mad Greydog",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "items": [
+    {
+      "_id": "7dc96c5638719e08",
+      "name": "Heortling Warrior",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "keyword",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "0c66f594bb3e0108",
+      "name": "Sword",
+      "type": "ability",
+      "system": {
+        "rating": 0,
+        "abilityType": "breakout",
+        "keywordId": "7dc96c5638719e08",
+        "breakoutBonus": 5,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "857f48bee927e8c1",
+      "name": "Air Rune",
+      "type": "ability",
+      "system": {
+        "rating": 13,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": ""
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "3b895754b219005d",
+      "name": "Berserk Ferocity",
+      "type": "ability",
+      "system": {
+        "rating": 17,
+        "abilityType": "standalone",
+        "keywordId": "",
+        "breakoutBonus": 0,
+        "isAugmenting": false,
+        "description": "Augments attacks. Feels no hesitation or fear. Cannot be negotiated with."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    },
+    {
+      "_id": "1de5041d4e4a1e89",
+      "name": "Broken Mind",
+      "type": "consequence",
+      "system": {
+        "degree": 4,
+        "penalty": -20,
+        "source": "Idrima",
+        "recovering": false,
+        "description": "Permanent. Idrima fed on his mind months ago. Removes all capacity for social, reasoning, or magical action."
+      },
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "folder": "37ffa656767042b3",
+  "flags": {},
+  "system": {
+    "resistanceRating": 22,
+    "resistanceLabel": "Hard (22) \u2014 sword",
+    "npcType": "independent",
+    "notes": "<p><strong>Resolve Points:</strong> 3. Attacks immediately, no tactics, does not flee. +3 from surprise on first exchange unless party was warned. Can be incapacitated.</p><p>After combat \u2014 Vishi's Spirit Rune vs. Challenging (15): fragments \u2014 cold woman, she took something, still hungry. 2\u00b0 victory: clear image of stone carvings inside tower.</p><p>Scenario prefers he is brought back to Clearwine Ford rather than left or killed.</p>"
+  }
+}

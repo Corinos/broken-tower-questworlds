@@ -1,0 +1,12 @@
+{
+  "name": "broken-tower-questworlds",
+  "version": "1.0.0",
+  "description": "Build tooling for The Broken Tower QuestWorlds adventure module",
+  "scripts": {
+    "build": "fvtt package workon broken-tower-questworlds --type Module && fvtt package pack broken-tower",
+    "unpack": "fvtt package workon broken-tower-questworlds --type Module && fvtt package unpack broken-tower --out packs/src/broken-tower"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.0"
+  }
+}
